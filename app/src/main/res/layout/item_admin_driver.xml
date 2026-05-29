@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvDriverName"
+                android:text="Mark Reyes"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/tvRating"
+                android:text="★ 4.8"
+                android:textSize="12sp"
+                android:textColor="#FFC107"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDriverPhone"
+            android:text="09123456780"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvVehicleType"
+            android:text="Motorcycle"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnVerify"
+                android:text="Verify"
+                android:backgroundTint="#4CAF50"
+                android:textSize="11sp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:layout_width="0dp"
+                android:layout_height="36dp"/>
+
+            <Button
+                android:id="@+id/btnEarnings"
+                android:text="Earnings"
+                android:backgroundTint="#F57C00"
+                android:textSize="11sp"
+                android:layout_weight="1"
+                android:layout_marginStart="3dp"
+                android:layout_marginEnd="3dp"
+                android:layout_width="0dp"
+                android:layout_height="36dp"/>
+
+            <Button
+                android:id="@+id/btnSchedule"
+                android:text="Schedule"
+                android:backgroundTint="#2196F3"
+                android:textSize="11sp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:layout_width="0dp"
+                android:layout_height="36dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
